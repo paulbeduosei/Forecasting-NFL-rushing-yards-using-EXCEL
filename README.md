@@ -114,3 +114,4 @@ before it). I scored all four on the same seasons, 1985-2008, using:
 ## Tools
 
 Microsoft Excel: formulas, Analysis ToolPak (regression), charts
+Data Source: The Practice of Statistics for Business and Economics 3rd edition, Moore, McCabe, Alwan, Craig, Duckworth
