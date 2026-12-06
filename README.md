@@ -103,7 +103,7 @@ before it). I scored all four on the same seasons, 1985-2008, using:
 
 ## How to use
 
-1. Download `nfl-rushing-forecast.xlsx` and open it in Excel.
+1. Download  and open it in Excel.
 2. Start on the **Overview** sheet for the summary.
 3. To experiment, change the alpha values on the **Exp Smoothing** sheet. The
    forecasts, errors and rankings on the Overview update automatically.
